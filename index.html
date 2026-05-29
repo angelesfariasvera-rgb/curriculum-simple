@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - María de los Ángeles Farías Vera</title>
+    <style>
+        :root {
+            --primary-color: #2c3e50;
+            --accent-color: #4e5a56;
+            --bg-color: #fdfdfd;
+            --light-bg: #f8f9fa;
+            --border-color: #e5e7eb;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .cv-container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: #ffffff;
+        }
+
+        /* Encabezado */
+        header {
+            border-bottom: 2px solid var(--primary-color);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            font-weight: 700;
+            color: var(--primary-color);
+            line-height: 1.1;
+            letter-spacing: -0.5px;
+        }
+
+        h2 {
+            font-size: 1.25rem;
+            color: var(--accent-color);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            border-bottom: 1px solid var(--border-color);
+            padding-bottom: 5px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 15px;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        .contact-info span {
+            display: flex;
+            align-items: center;
+        }
+
+        /* Estructura de Secciones */
+        section {
+            margin-bottom: 35px;
+        }
+
+        p.profile-text {
+            font-size: 1.05rem;
+            text-align: justify;
+        }
+
+        /* Experiencia y Educación */
+        .item {
+            margin-bottom: 20px;
+        }
+
+        .item-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            flex-wrap: wrap;
+            margin-bottom: 5px;
+        }
+
+        .role {
+            font-weight: 600;
+            font-size: 1.1rem;
+            color: var(--primary-color);
+        }
+
+        .company {
+            font-style: italic;
+            color: #555;
+        }
+
+        .date {
+            font-size: 0.9rem;
+            color: #777;
+            font-weight: 500;
+        }
+
+        ul {
+            list-style-type: none;
+            padding-left: 0;
+        }
+
+        ul li {
+            position: relative;
+            padding-left: 15px;
+            margin-bottom: 4px;
+            font-size: 0.95rem;
+        }
+
+        ul li::before {
+            content: "•";
+            color: var(--accent-color);
+            font-weight: bold;
+            position: absolute;
+            left: 0;
+        }
+
+        /* Habilidades */
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+            gap: 15px;
+            background-color: var(--light-bg);
+            padding: 20px;
+            border-radius: 6px;
+            border-left: 4px solid var(--accent-color);
+        }
+
+        .skills-category h3 {
+            font-size: 0.95rem;
+            text-transform: uppercase;
+            color: #555;
+            margin-bottom: 5px;
+            letter-spacing: 0.5px;
+        }
+
+        .skills-category p {
+            font-size: 0.95rem;
+        }
+
+        
+    </style>
+</head>
+<body>
+
+<div class="cv-container">
+
+    <header>
+        <h1>María de los Ángeles Farías Vera</h1>
+        <div class="contact-info">
+            <span><strong>📍 Ciudad:</strong> Valparaíso, Chile</span>
+            <span><strong>📧 Correo:</strong> angelesfariasvera@gmail.com</span>
+            <span><strong>📞 Teléfono:</strong> +569 2877 7935 </span>
+            <span><strong>🎂 F. Nacimiento:</strong> 13/05/1997</span>
+        </div>
+    </header>
+
+    <section>
+        <h2>Perfil Profesional</h2>
+        <p class="profile-text">
+            Trabajadora con experiencia en atención al cliente, ventas, caja y labores administrativas. Con formación técnica en ventas (dual) y curso de cajero bancario. Poseo una excelente capacidad de comunicación y empatía con clientes, además de un gran desempeño utilizando herramientas de ofimática como Microsoft Excel y Word. Me considero una persona proactiva, responsable y eficiente bajo presión.
+        </p>
+    </section>
+
+    <section>
+        <h2>Experiencia Laboral</h2>
+
+        <div class="item">
+            <div class="item-header">
+                <div>
+                    <span class="role">Cajera Polifuncional / Ventas</span> — 
+                    <span class="company">Golden Sushi (Valparaíso)</span>
+                </div>
+                <span class="date">Septiembre 2023 – Julio 2025</span>
+            </div>
+            <ul>
+                <li>Manejo de dinero y cierre de caja.</li>
+                <li>Atención presencial, telefónica y virtual a clientes.</li>
+                <li>Venta de productos y gestión de pedidos.</li>
+                <li>Creación de imágenes promocionales.</li>
+                <li>Reposición de productos, inventario y limpieza del local.</li>
+            </ul>
+        </div>
+
+        <div class="item">
+            <div class="item-header">
+                <div>
+                    <span class="role">Asistente Administrativa / Atención a Clientes</span> — 
+                    <span class="company">Igma Comercial (Valparaíso)</span>
+                </div>
+                <span class="date">2021 – 2023</span>
+            </div>
+            <ul>
+                <li>Atención virtual y presencial a clientes junto con la captación y seguimiento en línea.</li>
+                <li>Administración de ventas web y creación de imágenes publicitarias.</li>
+                <li>Tramitación en bancos y gestión documental.</li>
+                <li>Cobros, emisión de facturas, boletas y órdenes de compra.</li>
+                <li>Gestión de entrevistas laborales y apoyo directo a jefatura.</li>
+                <li>Elaboración de reportes diarios y verificación de inventario mediante Excel.</li>
+            </ul>
+        </div>
+
+        <div class="item">
+            <div class="item-header">
+                <div>
+                    <span class="role">Asistente Técnica / Ventas</span> — 
+                    <span class="company">M5 Soluciones Industriales (Valparaíso)</span>
+                </div>
+                <span class="date">2020 – 2021</span>
+            </div>
+            <ul>
+                <li>Atención al cliente y elaboración de cotizaciones.</li>
+                <li>Cierre de ventas telefónicas y servicio de postventa.</li>
+                <li>Distribución eficiente de tiempos operativos en maquinarias.</li>
+            </ul>
+        </div>
+
+        <div class="item">
+            <div class="item-header">
+                <div>
+                    <span class="role">Vendedora (Pre-práctica de educación media)</span> — 
+                    <span class="company">Sodimac Constructor (Valparaíso)</span>
+                </div>
+                <span class="date">2014</span>
+            </div>
+            <ul>
+                <li>Atención al cliente y reposición de productos.</li>
+                <li>Verificación de stock, limpieza y orden de la sala de ventas.</li>
+            </ul>
+        </div>
+
+    </section>
+
+    <section>
+        <h2>Educación y Formación</h2>
+        
+        <div class="item">
+            <div class="item-header">
+                <div>
+                    <span class="role">Curso de Cajero Bancario</span> — 
+                    <span class="company">AulaBancaria</span>
+                </div>
+                <span class="date">Febrero 2025</span>
+            </div>
+            <ul>
+                <li>Formación avanzada en ley de cheques y cuentas corrientes.</li>
+                <li>Reconocimiento de billete nacional y moneda extranjera (dólar y euro).</li>
+                <li>Identificación de cédula de identidad y procesos rigurosos de cuadratura de caja.</li>
+            </ul>
+        </div>
+
+        <div class="item">
+            <div class="item-header">
+                <div>
+                    <span class="role">Egresada de la carrera Ventas Dual</span> — 
+                    <span class="company">Instituto Superior de Comercio Francisco Araya Bennett</span>
+                </div>
+                <span class="date">2011 – 2014</span>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2>Habilidades y Otros Datos</h2>
+        <div class="skills-grid">
+            <div class="skills-category">
+                <h3>Área Comercial</h3>
+                <p>Atención al cliente (online/presencial), manejo de caja, ventas, cotizaciones y fidelización.</p>
+            </div>
+            <div class="skills-category">
+                <h3>Herramientas Digitales</h3>
+                <p>Microsoft Excel, Microsoft Word, gestión de correo electrónico y diseño de imágenes publicitarias.</p>
+            </div>
+            <div class="skills-category">
+                <h3>Competencias</h3>
+                <p>Proactividad, honestidad, excelente comunicación, empatía y trabajo bajo presión.</p>
+            </div>
+            <div class="skills-category">
+                <h3>Información Adicional</h3>
+                <p>Licencia de conducir Clase C activa.</p>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+</body>
+</html>
